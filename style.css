@@ -1,0 +1,290 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.sky{
+   position: absolute; 
+   width: 100vw;
+   height: 45vh;
+   filter: brightness(30deg);
+}
+.flying-bird{
+    width: 200px;
+    top: -20px;
+    position: absolute;
+    left: 30%;
+}
+
+.building{
+position: absolute;
+width: 100vw;
+top: 0px;
+}
+.Aeroplane{
+    width: 400px;
+    position: absolute;
+    top: -10px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: Aeroplane;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes Aeroplane {
+    from{
+        transform: translate(1170px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+}
+.helicopter{
+    width: 200px;
+    position: absolute;
+    top: 50px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: helicopter;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes helicopter {
+     from{
+        transform: translate(1170px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+
+}
+
+.blue-roadside{
+     background-color: #7fb2ee;
+    width: 100vw;
+    height: px;
+    position: absolute;
+    top: 270px;
+    z-index: 1px;
+}
+.green-roadside{
+ background-color: #58f758;
+    width: 100vw;
+    height: 12px;
+    position: absolute;
+    top: 305px;
+    z-index: 1px;
+}
+.man{
+    width: 150px;
+    position: absolute;
+    top: 110px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: man;
+    animation-duration: 13s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes man {
+     from{
+        transform: translate(1400px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+}
+.lady{
+   width: 140px;
+    position: absolute;
+    top: 120px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: lady;
+    animation-duration: 13s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes lady {
+    from{
+        transform: translate(-400px,0px);
+    }
+    to{
+      transform: translate(1500px,0px);
+    }
+}
+.bikeman{
+    width: 140px;
+    position: absolute;
+    top: 190px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bikeman;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes bikeman {
+    from{
+        transform: translate(1500px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+}
+.police-car{
+    width: 200px;
+    position: absolute;
+    top: 177px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: police-car;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes police-car {
+      from{
+        transform: translate(1500px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+}
+.road{
+    width:100vw;
+    height: 25vh;
+    position: absolute;
+    top: 315px;
+}
+.roadside{
+    background-color: #313030;
+    position: absolute;
+    width: 100vw;
+    height: 9vh;
+    top: 465px ;
+}
+.road2{
+    width:100vw;
+    height: 25vh;
+    position: absolute;
+    top: 518px;
+}
+.blue-truck{
+    width: 190px;
+    position: absolute;
+    top: 240px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: blue-truck;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes blue-truck {
+      from{
+        transform: translate(1500px,0px);
+    }
+    to{
+        transform: translate(-400px,0px);
+    }
+}
+.street-light{
+    width: 100px;
+    position: absolute;
+    top: 315px;
+    left: 10px;
+}
+.one-way{
+    width: 200px;
+    position: absolute;
+    top: 290px;
+    left: 250px; 
+}
+.street-light2{
+     width: 100px;
+    position: absolute;
+    top: 315px;
+    left: 650px;
+}
+.street-light3{
+     width: 100px;
+    position: absolute;
+    top: 315px;
+    left: 1000px;
+}
+.one-way2{
+    width: 200px;
+    position: absolute;
+    top: 290px;
+    left: 1230px; 
+}
+.sport-car{
+    width: 200px;
+    position: absolute;
+    top: 510px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: sport-car;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes sport-car {
+      from{
+        transform: translate(-400px,0px);
+    }
+    to{
+        transform: translate(1500px,0px);
+    }
+}
+.yellow-truck{
+     width: 220px;
+    position: absolute;
+    top: 540px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: yellow-truck;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes yellow-truck {
+          from{
+        transform: translate(-400px,0px);
+    }
+    to{
+        transform: translate(1500px,0px);
+    }
+}
+.orange-car{
+    width: 220px;
+    position: absolute;
+    top: 590px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: orange-car;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes orange-car {
+          from{
+        transform: translate(-400px,0px);
+    }
+    to{
+        transform: translate(1500px,0px);
+    }
+}
+
+.bycicle{
+    width: 150px;
+    position: absolute;
+    top: 550px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bycicle;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes bycicle {
+          from{
+        transform: translate(-400px,0px);
+    }
+    to{
+        transform: translate(1500px,0px);
+    }
+}
+      
